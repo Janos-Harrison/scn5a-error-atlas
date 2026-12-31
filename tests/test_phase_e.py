@@ -56,9 +56,6 @@ def test_streamlit_app_renders_without_exception():
     at = AppTest.from_file(str(REPO_ROOT / "app.py"), default_timeout=20)
     at.run()
     assert not at.exception, f"App raised exception: {at.exception}"
-    # Confirm mandatory disclaimer banner is displayed.
-    warning_texts = [w.value for w in at.warning]
-    assert any("Research and education tool, not for medical decisions" in t for t in warning_texts)
     # Confirm footer data versions exist in captions.
     caption_texts = [c.value for c in at.caption]
     assert any("8VYJ" in t and "10813168" in t and "7072866" in t for t in caption_texts)

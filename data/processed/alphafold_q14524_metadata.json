@@ -1,0 +1,14 @@
+{
+  "entryId": "AF-Q14524-F1",
+  "gene": "SCN5A",
+  "uniprotAccession": "Q14524",
+  "uniprotDescription": "Sodium channel protein type 5 subunit alpha",
+  "organismScientificName": "Homo sapiens",
+  "uniprotStart": 1,
+  "uniprotEnd": 2016,
+  "latestVersion": 6,
+  "modelCreatedDate": "2025-08-01T00:00:00Z",
+  "globalMetricValue": 67.25,
+  "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-Q14524-F1-model_v6.pdb",
+  "cifUrl": "https://alphafold.ebi.ac.uk/files/AF-Q14524-F1-model_v6.cif"
+}

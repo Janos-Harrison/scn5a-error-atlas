@@ -1,0 +1,225 @@
+{
+  "10813168": {
+    "id": 10813168,
+    "doi": "10.5281/zenodo.10813168",
+    "html_url": "https://zenodo.org/records/10813168",
+    "parent_url": "https://zenodo.org/records/8208687",
+    "title": "Predictions for AlphaMissense",
+    "version": null,
+    "publication_date": "2023-09-19",
+    "access_right": "open",
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "creators": [
+      "Jun Cheng",
+      "Guido Novati",
+      "Joshua Pan",
+      "Clare Bycroft",
+      "Akvil\u0117 \u017demgulyt\u0117",
+      "Taylor Applebaum",
+      "Alexander Pritzel",
+      "Lai Hong Wong",
+      "Michal Zielinski",
+      "Tobias Sargeant",
+      "Rosalia G. Schneider",
+      "Andrew W. Senior",
+      "John Jumper",
+      "Demis Hassabis",
+      "Pushmeet Kohli",
+      "\u017diga Avsec"
+    ],
+    "related_identifiers": null,
+    "description": "<p>This repository provide <a href=\"https://www.science.org/doi/10.1126/science.adg7492\">AlphaMissense</a> predictions. For questions about AlphaMissense or the prediction Database please email alphamissense@google.com.&nbsp;</p>\n<h2>File descriptions</h2>\n<p><strong>AlphaMissense_hg19.tsv.gz, AlphaMissense_hg38.tsv.gz</strong></p>\n<p>Predictions for all possible single nucleotide missense variants (71M) from 19k human protein-coding genes (canonical transcripts) for both hg19 and hg38 coordinates. These files are sorted by genomic coordinates.</p>\n<p><strong>AlphaMissense_gene_hg19.tsv.gz, AlphaMissense_gene_hg38.tsv.gz</strong></p>\n<p>Gene-level average predictions, which were computed by taking the mean alphamissense_pathogenicity over all possible missense variants in a transcript (canonical transcript).&nbsp;</p>\n<p><strong>AlphaMissense_aa_substitutions.tsv.gz</strong></p>\n<p>Predictions for all possible single amino acid substitutions within 20k UniProt canonical isoforms (216M protein variants). These are a superset of the amino acid substitutions induced by single nucleotide missense variants. This file uses UniProt accession numbers for proteins and does not have genomic coordinates.&nbsp;</p>\n<p><strong>AlphaMissense_isoforms_hg38.tsv.gz</strong></p>\n<p>Predictions for all possible missense variants for 60k non-canonical transcript isoforms (hg38, GENCODE V32). This file has transcript_id but no UniProt accession numbers. Predictions for non-canonical isoforms were not thoroughly evaluated and should be used with caution. This file is sorted by genomic coordinates.</p>\n<p><strong>AlphaMissense_isoforms_aa_substitutions.tsv.gz</strong></p>\n<p>Predictions for all possible single amino acid substitutions for 60k non-canonical transcript isoforms (GENCODE V32). These are a superset of the amino acid substitutions induced by single nucleotide missense variants.This file has transcript_id but no UniProt accession numbers.&nbsp;</p>\n<p>All transcript annotations are based on GENCODE V27 (hg19) or V32 (hg38). Canonical transcripts are defined as described in the <a href=\"https://www.science.org/doi/10.1126/science.adg7492\">publication</a>.</p>\n<p>All files are compressed with bgzip.</p>\n<h2>Column descriptions <strong>&nbsp;</strong></h2>\n<p>Note that not all columns are present in every file.</p>\n<p><strong>CHROM</strong></p>\n<p>The chromosome as a string: chr&lt;N&gt;, where N is one of [1-22, X, Y, M].</p>\n<p><strong>POS</strong></p>\n<p>Genome position (1-based).</p>\n<p><strong>REF</strong></p>\n<p>The reference nucleotide (GRCh38.p13 for hg38, GRCh37.p13 for hg19).</p>\n<p><strong>ALT</strong></p>\n<p>The alternative nucleotide.</p>\n<p><strong>genome</strong></p>\n<p>The genome build, hg38 or hg19.</p>\n<p><strong>uniprot_id</strong></p>\n<p>UniProtKB accession number of the protein in which the variant induces a single amino-acid substitution (<a href=\"https://www.uniprot.org/release-notes/2021-04-07-release\">UniProt release 2021_02</a>).</p>\n<p><strong>&nbsp;transcript_id</strong></p>\n<p>Ensembl transcript ID from GENCODE V27 (hg19) or V32 (hg38).</p>\n<p><strong>protein_variant</strong></p>\n<p>Amino acid change induced by the alternative allele, in the format &lt;Reference amino acid&gt;&lt;POS_aa&gt;&lt;Alternative amino acid&gt; (e.g. V2L). POS_aa is the 1-based position of the residue within the protein amino acid sequence.</p>\n<p><strong>am_pathogenicity</strong></p>\n<p>Calibrated AlphaMissense pathogenicity scores (ranging between 0 and 1), which can be interpreted as the predicted probability of a variant being clinically pathogenic.</p>\n<p><strong>am_class</strong></p>\n<p>Classification of the protein_variant into one of three discrete categories: 'likely_benign', 'likely_pathogenic', or 'ambiguous'. These are derived using the following thresholds: 'likely_benign' if alphamissense_pathogenicity &lt; 0.34; 'likely_pathogenic' if alphamissense_pathogenicity &gt; 0.564; and 'ambiguous' otherwise.</p>\n<p><strong>mean_am_pathogenicity</strong></p>\n<p>The average alphamissense_pathogenicity of all missense variants per transcript.</p>\n<h2>License&nbsp;</h2>\n<p>Copyright (2023) DeepMind Technologies Limited</p>\n<p>All materials are licensed under the Creative Commons Attribution 4.0 International License (CC-BY) (the &ldquo;License&rdquo;).&nbsp; You may obtain a copy of the License at:<a href=\"https://creativecommons.org/licenses/by/4.0/legalcode\"> https://creativecommons.org/licenses/by/4.0/legalcode</a>.</p>\n<p>Unless required by applicable law or agreed to in writing, all materials distributed under the License are distributed on an \"AS IS\" AND &ldquo;AS AVAILABLE&rdquo; BASIS, WITHOUT REPRESENTATIONS, WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.</p>\n<p>Researchers interested in predictions not yet provided can send an expression of interest to <a href=\"mailto:alphamissense@google.com\">alphamissense@google.com</a>.<strong>&nbsp;</strong></p>\n<h2>Disclaimer</h2>\n<p>This is not an officially supported Google product</p>\n<p>The AlphaMissense Database contains predictions with varying levels of confidence, caution should be exercised in use. The information provided is not intended to be a substitute for professional medical advice, diagnosis, or treatment, and does not constitute medical or other professional advice. AlphaMissense has not been validated for, and is not approved for, any clinical use.</p>\n<h2>Citation</h2>\n<p>If you use this resource for your research please cite the <a href=\"https://www.science.org/doi/10.1126/science.adg7492\">following publication</a>:</p>\n<p>&ldquo;Accurate proteome-wide missense variant effect prediction with AlphaMissense&rdquo;</p>\n<p>Jun Cheng, Guido Novati, Joshua Pan, Clare Bycroft, Akvil\u0117 \u017demgulyt\u0117, Taylor Applebaum, Alexander Pritzel, Lai Hong Wong, Michal Zielinski, Tobias Sargeant, Rosalia G. Schneider, Andrew W. Senior, John Jumper, Demis Hassabis, Pushmeet Kohli, \u017diga Avsec&nbsp;</p>\n<h2>Data format samples</h2>\n<p><strong>AlphaMissense_hg19.tsv.gz, AlphaMissense_hg38.tsv.gz</strong></p>\n<p>#CHROM&nbsp; POS&nbsp; &nbsp; &nbsp; &nbsp; REF&nbsp; &nbsp; ALT &nbsp; &nbsp; &nbsp; genome&nbsp; &nbsp; &nbsp; &nbsp; uniprot_id&nbsp; transcript_id&nbsp; &nbsp; &nbsp; protein_variant&nbsp; am_pathogenicity&nbsp; am_class</p>\n<p>chr1&nbsp; &nbsp; 69094&nbsp; &nbsp; &nbsp; G&nbsp; &nbsp; &nbsp; T &nbsp; &nbsp; &nbsp; &nbsp; hg38&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Q8NH21&nbsp; &nbsp; &nbsp; ENST00000335137.4&nbsp; V2L&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.2937&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; likely_benign</p>\n<p>chr1&nbsp; &nbsp; 69094&nbsp; &nbsp; &nbsp; G&nbsp; &nbsp; &nbsp; C &nbsp; &nbsp; &nbsp; &nbsp; hg38&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Q8NH21&nbsp; &nbsp; &nbsp; ENST00000335137.4&nbsp; V2L&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.2937&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; likely_benign</p>\n<p>chr1&nbsp; &nbsp; 69094&nbsp; &nbsp; &nbsp; G&nbsp; &nbsp; &nbsp; A &nbsp; &nbsp; &nbsp; &nbsp; hg38&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Q8NH21&nbsp; &nbsp; &nbsp; ENST00000335137.4&nbsp; V2M&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.3296&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; likely_benign</p>\n<p>chr1&nbsp; &nbsp; 69095&nbsp; &nbsp; &nbsp; T&nbsp; &nbsp; &nbsp; C &nbsp; &nbsp; &nbsp; &nbsp; hg38&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Q8NH21&nbsp; &nbsp; &nbsp; ENST00000335137.4&nbsp; V2A&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.2609&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; likely_benign</p>\n<p><strong>AlphaMissense_aa_substitutions.tsv.gz</strong></p>\n<p>uniprot_id&nbsp; protein_variant&nbsp; am_pathogenicity&nbsp; am_class</p>\n<p>A0A024R1R8&nbsp; M1A&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.4673&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ambiguous</p>\n<p>A0A024R1R8&nbsp; M1C&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.3828&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ambiguous</p>\n<p><strong>AlphaMissense_gene_hg19.tsv.gz, AlphaMissense_gene_hg38.tsv.gz</strong></p>\n<p>transcript_id&nbsp; &nbsp; &nbsp; mean_am_pathogenicity</p>\n<p>ENST00000000233.5&nbsp; 0.7422697635438503</p>\n<p>ENST00000000412.3&nbsp; 0.37834258163288265</p>\n<p>ENST00000001008.4&nbsp; 0.4222901115567318</p>\n<p>ENST00000001146.2&nbsp; 0.4666058543393151</p>\n<p><strong>AlphaMissense_isoforms_hg38.tsv.gz</strong></p>\n<p>#CHROM&nbsp; POS&nbsp; &nbsp; &nbsp; &nbsp; REF&nbsp; &nbsp; ALT &nbsp; &nbsp; &nbsp; genome&nbsp; &nbsp; &nbsp; &nbsp; transcript_id&nbsp; &nbsp; &nbsp; protein_variant&nbsp; am_pathogenicity&nbsp; am_class</p>\n<p>chr1&nbsp; &nbsp; 65568&nbsp; &nbsp; &nbsp; A&nbsp; &nbsp; &nbsp; C &nbsp; &nbsp; &nbsp; &nbsp; hg38&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ENST00000641515.2&nbsp; K2Q&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.0938&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; likely_benign</p>\n<p>chr1&nbsp; &nbsp; 65568&nbsp; &nbsp; &nbsp; A&nbsp; &nbsp; &nbsp; G &nbsp; &nbsp; &nbsp; &nbsp; hg38&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ENST00000641515.2&nbsp; K2E&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.0766&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; likely_benign</p>\n<p>chr1&nbsp; &nbsp; 65569&nbsp; &nbsp; &nbsp; A&nbsp; &nbsp; &nbsp; G &nbsp; &nbsp; &nbsp; &nbsp; hg38&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ENST00000641515.2&nbsp; K2R&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.0756&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; likely_benign</p>\n<p>chr1&nbsp; &nbsp; 65569&nbsp; &nbsp; &nbsp; A&nbsp; &nbsp; &nbsp; T &nbsp; &nbsp; &nbsp; &nbsp; hg38&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ENST00000641515.2&nbsp; K2M&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.1732&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; likely_benign</p>\n<p><strong>&nbsp;</strong></p>\n<p><strong>AlphaMissense_isoforms_aa_substitutions.tsv.gz</strong></p>\n<p>transcript_id &nbsp; &nbsp; &nbsp; protein_variant&nbsp; am_pathogenicity&nbsp; am_class</p>\n<p>ENST00000000442.11&nbsp; M1A&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.2808&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; likely_benign</p>\n<p>ENST00000000442.11&nbsp; M1C&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.1724&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; likely_benign</p>\n<p>ENST00000000442.11&nbsp; M1D&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.7278&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; likely_pathogenic</p>\n<p>ENST00000000442.11&nbsp; M1E&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.5328&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ambiguous</p>\n<p>&nbsp;</p>",
+    "files": [
+      {
+        "key": "AlphaMissense_gene_hg38.tsv.gz",
+        "size_bytes": 253636,
+        "checksum": "md5:529e3b51cec079272c571affde6f0376"
+      },
+      {
+        "key": "AlphaMissense_isoforms_hg38.tsv.gz",
+        "size_bytes": 1177361934,
+        "checksum": "md5:018771baa0dcc7ef79772448f8b8c354"
+      },
+      {
+        "key": "AlphaMissense_isoforms_aa_substitutions.tsv.gz",
+        "size_bytes": 2461351945,
+        "checksum": "md5:112b1921cfcdb3a1047532abe449ad59"
+      },
+      {
+        "key": "AlphaMissense_hg38.tsv.gz",
+        "size_bytes": 642961469,
+        "checksum": "md5:9fd167735f16a1b87da6eb3e4c25fcb5"
+      },
+      {
+        "key": "AlphaMissense_hg19.tsv.gz",
+        "size_bytes": 622293310,
+        "checksum": "md5:3f14fba08c60b09a90a2ae14b7802e4c"
+      },
+      {
+        "key": "AlphaMissense_gene_hg19.tsv.gz",
+        "size_bytes": 243943,
+        "checksum": "md5:9a52a23bac9e4c8cfcf0f66688888e5e"
+      },
+      {
+        "key": "AlphaMissense_aa_substitutions.tsv.gz",
+        "size_bytes": 1207278510,
+        "checksum": "md5:b9ccb339e0de6cb0a8d1973ad2026576"
+      }
+    ]
+  },
+  "7072866": {
+    "id": 7072866,
+    "doi": "10.5281/zenodo.7072866",
+    "html_url": "https://zenodo.org/records/7072866",
+    "parent_url": "https://zenodo.org/records/7072865",
+    "title": "REVEL (Rare Exome Variant Ensemble Learner) Scores",
+    "version": "1.3",
+    "publication_date": "2021-05-03",
+    "access_right": "open",
+    "license": {
+      "id": "odc-odbl"
+    },
+    "creators": [
+      "Rothstein, Joseph",
+      "Sieh, Weiva"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.1016/j.ajhg.2016.08.016",
+        "relation": "isDescribedBy",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      }
+    ],
+    "description": "<p>REVEL is an ensemble method for predicting the pathogenicity of missense variants in the human genome.&nbsp; For more information, see&nbsp;<a href=\"https://sites.google.com/site/revelgenomics/\">https://sites.google.com/site/revelgenomics/</a>&nbsp;and&nbsp;<a href=\"https://dx.doi.org/10.1016/j.ajhg.2016.08.016\">https://dx.doi.org/10.1016/j.ajhg.2016.08.016</a>.</p>",
+    "files": [
+      {
+        "key": "revel-v1.3_segments_chrom_18.zip",
+        "size_bytes": 9825868,
+        "checksum": "md5:157a6d421a1379cb0ac3a047fb3dd3d5"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_22.zip",
+        "size_bytes": 14543133,
+        "checksum": "md5:830d9fbe4e3f700b177b43592c5c19ed"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_21.zip",
+        "size_bytes": 6832713,
+        "checksum": "md5:c06bb2dcdbd11d36d51a8af5aa36f2b4"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_19.zip",
+        "size_bytes": 40862900,
+        "checksum": "md5:287b2b74da0e8b145079b50fab6eb0ca"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_17.zip",
+        "size_bytes": 36479271,
+        "checksum": "md5:007d0f5e2b3e46fafc1242048a74c222"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom__Y.zip",
+        "size_bytes": 242673,
+        "checksum": "md5:3f8cd7601fbb49a4c4211b09e1b0f59c"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_16.zip",
+        "size_bytes": 26843490,
+        "checksum": "md5:6bfbe25857d11d08c72b4569e8c2e0ee"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_20.zip",
+        "size_bytes": 16131769,
+        "checksum": "md5:c6df0e06cc37df08fdd30f21db73f893"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom__X.zip",
+        "size_bytes": 25148777,
+        "checksum": "md5:af369f6678e25ee38c5d6fa26f1eb787"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_13.zip",
+        "size_bytes": 11806861,
+        "checksum": "md5:7174acf76b74756ae7228f57b8ba51d2"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_14.zip",
+        "size_bytes": 21833995,
+        "checksum": "md5:63df374f699ed6900c9c17c016bee9d6"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_15.zip",
+        "size_bytes": 21589073,
+        "checksum": "md5:b2a65feb2f4105110bdac4cd7e34f5a6"
+      },
+      {
+        "key": "revel-v1.3_all_chromosomes.zip",
+        "size_bytes": 667102707,
+        "checksum": "md5:3ea2bc33e6b5455fc7e9899da863b5fe"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_01.zip",
+        "size_bytes": 68628598,
+        "checksum": "md5:256767b203bb9caa3a266c96d8b5ae5f"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_02.zip",
+        "size_bytes": 50107773,
+        "checksum": "md5:3980c77b28fec268d81bf8a67f84810e"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_12.zip",
+        "size_bytes": 35934024,
+        "checksum": "md5:ae4f4fd6269e2c046184bc6db43d294c"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_03.zip",
+        "size_bytes": 39764607,
+        "checksum": "md5:fcbb46dfde80aa7e6b5d78d388951e81"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_11.zip",
+        "size_bytes": 39521090,
+        "checksum": "md5:ace4afd893bf2330d746ceb5ead0233e"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_04.zip",
+        "size_bytes": 27590257,
+        "checksum": "md5:2563cb360af7b5a4133f5941f3029f6b"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_10.zip",
+        "size_bytes": 26824243,
+        "checksum": "md5:195370cd523558d3d9300de3410f974e"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_05.zip",
+        "size_bytes": 30537855,
+        "checksum": "md5:3822547d92ae2a82f9ad75e5837d3ac4"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_09.zip",
+        "size_bytes": 27207491,
+        "checksum": "md5:be38b2b9b64bd76c802ccd81df3b2992"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_08.zip",
+        "size_bytes": 23501101,
+        "checksum": "md5:016c2f38f46d7e348eac4e7b280b182f"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_06.zip",
+        "size_bytes": 34038079,
+        "checksum": "md5:3801ea32b8dd82ac57e09eb46b982f82"
+      },
+      {
+        "key": "revel-v1.3_segments_chrom_07.zip",
+        "size_bytes": 31392997,
+        "checksum": "md5:decfc4428a398ea805f8137263c429f0"
+      }
+    ]
+  }
+}

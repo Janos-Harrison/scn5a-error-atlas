@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this educational analysis, please cite the underlying datasets (O'Neill et al. 2025, AlphaMissense, REVEL v1.3, PDB 8VYJ, AlphaFold DB Q14524) and this repository."
+title: "SCN5A Predictor Error Atlas"
+type: software
+authors:
+  - family-names: "Amalan"
+    given-names: "Janos Harrison"
+abstract: "A reproducible, region-resolved educational failure analysis of AlphaMissense and REVEL against a calibrated automated patch-clamp dataset of 252 SCN5A variants (O'Neill et al., 2025), with Biopython structural context from cryo-EM 8VYJ and AlphaFold AF-Q14524-F1 v6. Research and education tool, not for medical decisions."
+date-released: "2026-12-24"
+keywords:
+  - SCN5A
+  - Nav1.5
+  - Brugada syndrome
+  - AlphaMissense
+  - REVEL
+  - benchmark
+  - education
+references:
+  - type: article
+    title: "O'Neill et al. (2025) European Heart Journal SCN5A BrS APC study"
+    authors:
+      - family-names: "O'Neill"
+        given-names: "Matthew J."
+    journal: "European Heart Journal"
+    year: 2025
+    doi: "10.1093/eurheartj/ehaf874"
+  - type: dataset
+    title: "Predictions for AlphaMissense"
+    year: 2023
+    doi: "10.5281/zenodo.10813168"
+    url: "https://zenodo.org/records/10813168"
+  - type: dataset
+    title: "REVEL (Rare Exome Variant Ensemble Learner) Scores"
+    version: "1.3"
+    year: 2021
+    doi: "10.5281/zenodo.7072866"
+    url: "https://zenodo.org/records/7072866"
+  - type: article
+    title: "Structural basis of human Na v 1.5 gating mechanisms."
+    authors:
+      - family-names: "Biswas"
+        given-names: "R."
+    journal: "Proc Natl Acad Sci U S A"
+    volume: 122
+    year: 2025
+    doi: "10.1073/pnas.2416181122"

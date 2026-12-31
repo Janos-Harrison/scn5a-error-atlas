@@ -1,0 +1,13 @@
+# Minimum versions verified on Python 3.12.10 (Windows PowerShell)
+# All 31 tests pass with these versions or newer compatible releases.
+pandas>=3.1.2
+numpy>=2.5.5
+scipy>=1.18.1
+matplotlib>=3.11.2
+openpyxl>=3.1.5
+PyYAML>=6.0.5
+requests>=2.34.2
+biopython>=1.89
+streamlit>=1.69.0
+py3Dmol>=3.0.0
+pytest>=9.2.0

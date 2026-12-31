@@ -1,0 +1,127 @@
+{
+  "raw_excel": "data/raw/Supplemental Data_V2.xlsx",
+  "s1_rows_raw": 253,
+  "s1_duplicates_before_fix": [
+    {
+      "hgvsp_2015": "p.Asn1379Lys",
+      "CDS": "c.4137C>G",
+      "Vartype": "missense"
+    },
+    {
+      "hgvsp_2015": "p.Asn1379Lys",
+      "CDS": "c.4137C>A",
+      "Vartype": "missense"
+    }
+  ],
+  "s1_rows_dropped": [
+    {
+      "hgvsp_2015": "p.Asn1379Lys",
+      "CDS": "c.4137C>G",
+      "Vartype": "missense"
+    }
+  ],
+  "s1_rows_after_dedup": 252,
+  "s6_rows": 252,
+  "s7_rows": 252,
+  "s3_rows": 252,
+  "tidy_rows": 252,
+  "unmatched": {
+    "s6": {
+      "in_s1_only": [],
+      "in_s6_only": []
+    },
+    "s7": {
+      "in_s1_only": [],
+      "in_s7_only": []
+    },
+    "s3": {
+      "in_s1_only": [],
+      "in_s3_only": []
+    }
+  },
+  "hgvsp_2016_anomalies": [
+    {
+      "hgvsp_2015": "p.His151Arg",
+      "hgvsp_2016": "p.Leu136Pro",
+      "cds": "c.452A>G",
+      "pos_2016_minus_2015": -15
+    }
+  ],
+  "vartype_counts": {
+    "missense": 243,
+    "inframe_indel": 9
+  },
+  "abnormal_counts": {
+    "z_le_minus2": 147,
+    "z_le_minus3": 125,
+    "z_le_minus4": 101,
+    "z_gt_minus2": 105
+  },
+  "predictor_missing": {
+    "alphamissense_missing_n": 9,
+    "revel_missing_n": 9,
+    "variants_missing_predictors": [
+      "p.Leu236_Lys237delinsProTrp",
+      "p.Phe393del",
+      "p.Leu729del",
+      "p.Glu1064del",
+      "p.Asn1379del",
+      "p.Lys1492del",
+      "p.Phe1616del",
+      "p.Asp1689del",
+      "p.Ile1757del"
+    ]
+  },
+  "splice_flagged_gt_0_2": 28,
+  "region_counts": [
+    {
+      "region": "c_terminus",
+      "n": 18,
+      "abnormal_z2": 5,
+      "normal_z2": 13,
+      "missense": 18,
+      "inframe_indel": 0,
+      "splice_flagged": 0
+    },
+    {
+      "region": "linker",
+      "n": 38,
+      "abnormal_z2": 7,
+      "normal_z2": 31,
+      "missense": 36,
+      "inframe_indel": 2,
+      "splice_flagged": 4
+    },
+    {
+      "region": "n_terminus",
+      "n": 12,
+      "abnormal_z2": 5,
+      "normal_z2": 7,
+      "missense": 12,
+      "inframe_indel": 0,
+      "splice_flagged": 3
+    },
+    {
+      "region": "pore_loop",
+      "n": 94,
+      "abnormal_z2": 80,
+      "normal_z2": 14,
+      "missense": 92,
+      "inframe_indel": 2,
+      "splice_flagged": 11
+    },
+    {
+      "region": "tm_non_pore",
+      "n": 90,
+      "abnormal_z2": 50,
+      "normal_z2": 40,
+      "missense": 85,
+      "inframe_indel": 5,
+      "splice_flagged": 10
+    }
+  ],
+  "small_n_descriptive_regions": [
+    "c_terminus",
+    "n_terminus"
+  ]
+}

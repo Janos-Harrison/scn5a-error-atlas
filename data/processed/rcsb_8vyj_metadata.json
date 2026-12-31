@@ -1,0 +1,61 @@
+{
+  "rcsb_id": "8VYJ",
+  "title": "Structure of full-length human cardiac sodium channel - Class-I.",
+  "experimental_method": "ELECTRON MICROSCOPY",
+  "resolution_A": [
+    3.6
+  ],
+  "release_date": "2025-02-12T00:00:00.000+00:00",
+  "deposit_date": "2024-02-08T00:00:00.000+00:00",
+  "primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "Proc.Natl.Acad.Sci.USA",
+    "journal_id_ASTM": "PNASA6",
+    "journal_id_CSD": "0040",
+    "journal_id_ISSN": "1091-6490",
+    "journal_volume": "122",
+    "page_first": "e2416181122",
+    "page_last": "e2416181122",
+    "pdbx_database_id_DOI": "10.1073/pnas.2416181122",
+    "pdbx_database_id_PubMed": 40366698,
+    "rcsb_ORCID_identifiers": [
+      "0000-0001-7732-0115",
+      "0009-0006-4638-2755",
+      "0000-0003-0664-6972",
+      "?",
+      "?",
+      "?",
+      "0000-0002-7396-3225",
+      "0000-0002-6972-7940",
+      "0000-0002-1812-7267",
+      "0000-0003-3669-561X"
+    ],
+    "rcsb_authors": [
+      "Biswas, R.",
+      "Lopez-Serrano, A.L.",
+      "Purohit, A.",
+      "Ramirez-Navarro, A.",
+      "Huang, H.L.",
+      "Grandinetti, G.",
+      "Cheng, X.",
+      "Heissler, S.M.",
+      "Deschenes, I.",
+      "Chinthalapudi, K."
+    ],
+    "rcsb_journal_abbrev": "Proc Natl Acad Sci U S A",
+    "title": "Structural basis of human Na v 1.5 gating mechanisms.",
+    "year": 2025
+  },
+  "entity1_description": "Sodium channel protein type 5 subunit alpha",
+  "entity1_uniprot_ids": [
+    "Q14524"
+  ],
+  "entity1_chains": [
+    "A"
+  ],
+  "entity1_seq_len": 2016,
+  "entity1_organism": [
+    "Homo sapiens"
+  ]
+}

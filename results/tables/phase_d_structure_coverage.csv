@@ -1,0 +1,11 @@
+subset,region,n_total,n_in_8vyj,pct_in_8vyj,n_missing_8vyj,n_in_af
+all_252,pore_loop,94,94,100.0,0,94
+all_252,tm_non_pore,90,90,100.0,0,90
+all_252,linker,38,16,42.10526315789473,22,38
+all_252,c_terminus,18,7,38.88888888888889,11,18
+all_252,n_terminus,12,11,91.66666666666666,1,12
+missense_243,pore_loop,92,92,100.0,0,92
+missense_243,tm_non_pore,85,85,100.0,0,85
+missense_243,linker,36,15,41.66666666666667,21,36
+missense_243,c_terminus,18,7,38.88888888888889,11,18
+missense_243,n_terminus,12,11,91.66666666666666,1,12

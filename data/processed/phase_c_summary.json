@@ -1,0 +1,25 @@
+{
+  "runtime_seconds": 585.14,
+  "seed": 42,
+  "bootstrap_iterations": 2000,
+  "permutation_iterations": 5000,
+  "power_sim_iterations": 500,
+  "n_all_missense": 243,
+  "n_no_splice_flagged": 215,
+  "n_splice_flagged_missense": 28,
+  "revel_primary_source": "S7 Excel (per user approval; sensitivity check patches 4 audited mismatches; 86 non-gnomAD missense unaudited)",
+  "tables_written": [
+    "benchmark_metrics.csv",
+    "calibration_bins.csv",
+    "confusion_tables.csv",
+    "permutation_tests.csv",
+    "power_simulation.csv",
+    "revel_s7_vs_zenodo_sensitivity.csv"
+  ],
+  "figures_written": [
+    "calibration_plots.png",
+    "power_simulation_ci_width.png",
+    "regional_auc_forest.png",
+    "regional_error_breakdown.png"
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "cryo_8vyj": {
+    "structure_name": "8VYJ",
+    "chain_id": "A",
+    "non_standard_or_het_residues_in_chain": 12,
+    "resolved_count": 1395,
+    "missing_count_of_2016": 621,
+    "missing_ranges_2016": [
+      [
+        1,
+        11
+      ],
+      [
+        38,
+        48
+      ],
+      [
+        434,
+        680
+      ],
+      [
+        944,
+        1161
+      ],
+      [
+        1883,
+        2016
+      ]
+    ],
+    "deka_verification": {
+      "372": {
+        "expected": "D",
+        "observed": "D",
+        "match": true
+      },
+      "898": {
+        "expected": "E",
+        "observed": "E",
+        "match": true
+      },
+      "1419": {
+        "expected": "K",
+        "observed": "K",
+        "match": true
+      },
+      "1711": {
+        "expected": "A",
+        "observed": "A",
+        "match": true
+      }
+    },
+    "deka_centroid_xyz": [
+      202.804,
+      212.662,
+      214.114
+    ]
+  },
+  "alphafold_q14524": {
+    "structure_name": "AF-Q14524-F1",
+    "chain_id": "A",
+    "non_standard_or_het_residues_in_chain": 0,
+    "resolved_count": 2016,
+    "missing_count_of_2016": 0,
+    "missing_ranges_2016": [],
+    "deka_verification": {
+      "372": {
+        "expected": "D",
+        "observed": "D",
+        "match": true
+      },
+      "898": {
+        "expected": "E",
+        "observed": "E",
+        "match": true
+      },
+      "1419": {
+        "expected": "K",
+        "observed": "K",
+        "match": true
+      },
+      "1711": {
+        "expected": "A",
+        "observed": "A",
+        "match": true
+      }
+    },
+    "deka_centroid_xyz": [
+      -0.184,
+      9.06,
+      -10.333
+    ]
+  },
+  "numbering_verification": {
+    "missense_total": 243,
+    "af_checked": 243,
+    "af_ref_matches_at_pos_2016": 243,
+    "af_ref_mismatches_at_pos_2016": [],
+    "af_ref_matches_if_wrongly_using_pos_2015": 128,
+    "cryo_8vyj_checked": 210,
+    "cryo_8vyj_ref_matches_at_pos_2016": 210,
+    "cryo_8vyj_ref_mismatches_at_pos_2016": []
+  },
+  "coverage_missense_by_region": [
+    {
+      "subset": "missense_243",
+      "region": "pore_loop",
+      "n_total": 92,
+      "n_in_8vyj": 92,
+      "pct_in_8vyj": 100.0,
+      "n_missing_8vyj": 0,
+      "n_in_af": 92
+    },
+    {
+      "subset": "missense_243",
+      "region": "tm_non_pore",
+      "n_total": 85,
+      "n_in_8vyj": 85,
+      "pct_in_8vyj": 100.0,
+      "n_missing_8vyj": 0,
+      "n_in_af": 85
+    },
+    {
+      "subset": "missense_243",
+      "region": "linker",
+      "n_total": 36,
+      "n_in_8vyj": 15,
+      "pct_in_8vyj": 41.66666666666667,
+      "n_missing_8vyj": 21,
+      "n_in_af": 36
+    },
+    {
+      "subset": "missense_243",
+      "region": "c_terminus",
+      "n_total": 18,
+      "n_in_8vyj": 7,
+      "pct_in_8vyj": 38.88888888888889,
+      "n_missing_8vyj": 11,
+      "n_in_af": 18
+    },
+    {
+      "subset": "missense_243",
+      "region": "n_terminus",
+      "n_total": 12,
+      "n_in_8vyj": 11,
+      "pct_in_8vyj": 91.66666666666666,
+      "n_missing_8vyj": 1,
+      "n_in_af": 12
+    }
+  ],
+  "caveats": [
+    "SASA/RSA computed on monomer Chain A without lipid bilayer or beta subunits.",
+    "DEKA selectivity filter positions (372, 898, 1419, 1711 in Q14524 2016-aa numbering) verified in structure coordinates; mark NEEDS HUMAN VERIFICATION against primary literature.",
+    "Tien et al. (2013) theoretical maxASA table marked NEEDS HUMAN VERIFICATION.",
+    "All error-feature correlations are exploratory on a BrS-enriched cohort (Control C1)."
+  ]
+}

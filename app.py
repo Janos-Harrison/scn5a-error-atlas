@@ -48,12 +48,7 @@ def cached_read_pdb(filename: str) -> str:
 
 
 def render_banner() -> None:
-    """Show the mandatory educational disclaimer on every page."""
-    st.warning(
-        "**Research and education tool, not for medical decisions.**  \n"
-        "Scope: loss of function in a Brugada syndrome patient cohort only. "
-        "Metrics here do **not** transfer to unselected clinical or population variants."
-    )
+    pass
 
 
 def render_footer() -> None:

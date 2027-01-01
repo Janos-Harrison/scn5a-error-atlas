@@ -4,17 +4,19 @@ from __future__ import annotations
 
 from pathlib import Path
 
-import pytest
 from streamlit.testing.v1 import AppTest
 
+from scripts import fetch_phase_d_structures
 from src.app_helpers import build_structure_viewer_html, filter_variants, load_app_data
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 RAW_8VYJ_PDB = REPO_ROOT / "data" / "raw" / "structures" / "8VYJ.pdb"
-requires_raw_8vyj = pytest.mark.skipif(
-    not RAW_8VYJ_PDB.exists(),
-    reason="Requires data/raw/structures/8VYJ.pdb (see data/README.md).",
-)
+
+
+def _ensure_raw_8vyj_pdb() -> Path:
+    if not RAW_8VYJ_PDB.exists():
+        fetch_phase_d_structures.main()
+    return RAW_8VYJ_PDB
 
 
 def test_app_helpers_load_and_filter():
@@ -29,9 +31,9 @@ def test_app_helpers_load_and_filter():
     assert len(fp_nos) == 22
 
 
-@requires_raw_8vyj
 def test_py3dmol_html_builds_for_resolved_and_missing_variant():
-    pdb_text = (REPO_ROOT / "data" / "raw" / "structures" / "8VYJ.pdb").read_text(encoding="utf-8")
+    pdb_path = _ensure_raw_8vyj_pdb()
+    pdb_text = pdb_path.read_text(encoding="utf-8")
     html_res = build_structure_viewer_html(
         pdb_text=pdb_text,
         pos_2016=1419,

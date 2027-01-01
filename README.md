@@ -26,18 +26,18 @@ python -m streamlit run app.py
 
 ## Reproduce
 
-Place `Supplemental Data_V2.xlsx` (O'Neill et al., 2025) at `data/raw/Supplemental Data_V2.xlsx` (see [data/README.md](data/README.md)).
+`Supplemental Data_V2.xlsx` (O'Neill et al., 2025; CC BY 4.0) is included at `data/raw/Supplemental Data_V2.xlsx` (see `data/README.md`).
 
 Fetch inputs and run phases in order:
 
 ```powershell
-py scripts/fetch_phase_d_structures.py
-py scripts/fetch_phase_b_sources.py
-py scripts/fetch_alphamissense_scn5a.py
-py scripts/run_phase_a.py
-py scripts/run_phase_b.py
-py scripts/run_phase_c.py
-py scripts/run_phase_d.py
+python scripts/fetch_phase_d_structures.py
+python scripts/fetch_phase_b_sources.py
+python scripts/fetch_alphamissense_scn5a.py
+python scripts/run_phase_a.py
+python scripts/run_phase_b.py
+python scripts/run_phase_c.py
+python scripts/run_phase_d.py
 ```
 
 ## Repository Structure

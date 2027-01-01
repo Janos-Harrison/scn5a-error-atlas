@@ -16,6 +16,7 @@ This repository benchmarks AlphaMissense and REVEL against patch-clamp peak sodi
 python -m pip install -r requirements.txt
 python -m scripts.fetch_phase_d_structures
 python -m streamlit run app.py
+```
 
 ## Key Findings
 

@@ -18,8 +18,9 @@ venv/
 env/
 ENV/
 
-# Raw downloaded data (not redistributed here; see data/README.md)
-data/raw/
+# Raw downloaded data (keep Supplemental Data_V2.xlsx under CC BY 4.0)
+data/raw/*
+!data/raw/Supplemental Data_V2.xlsx
 
 # IDE and OS junk
 .vscode/

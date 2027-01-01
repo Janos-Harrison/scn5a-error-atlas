@@ -10,12 +10,12 @@ This repository benchmarks AlphaMissense and REVEL against patch-clamp peak sodi
 
 ## Quickstart
 
-```powershell
-py -m pip install -r requirements.txt
-py -m pytest -v
-py scripts/check_numbers.py
-py -m streamlit run app.py
-```
+> Commands below use `python`. On Windows you may need `py`, and on macOS/Linux you may need `python3` (inside your virtual environment if you use one).
+
+```bash
+python -m pip install -r requirements.txt
+python -m scripts.fetch_phase_d_structures
+python -m streamlit run app.py
 
 ## Key Findings
 
@@ -45,7 +45,7 @@ py scripts/run_phase_d.py
 .
 ├── .github/            -- CI test workflow
 ├── data/
-│   ├── raw/            -- Raw inputs (gitignored)
+│   ├── raw/            -- Supplemental Data_V2.xlsx included (CC BY 4.0); other raw downloads gitignored
 │   ├── processed/      -- Cleaned tables and audit reports
 │   └── README.md       -- Data notes
 ├── results/
@@ -68,3 +68,9 @@ py scripts/run_phase_d.py
 - Patch-clamp: O'Neill et al. (2025), Eur. Heart J., DOI `10.1093/eurheartj/ehaf874`.
 - Predictors: AlphaMissense (Zenodo `10813168`, Cheng et al., 2023) and REVEL v1.3 (Zenodo `7072866`, Ioannidis et al., 2016).
 - Structures: PDB `8VYJ` (Biswas et al., 2025) and AlphaFold `AF-Q14524-F1` v6.
+
+## Raw Source Data
+
+- **File:** `data/raw/Supplemental Data_V2.xlsx`
+- **Source:** O'Neill et al., *European Heart Journal* (DOI: `10.1093/eurheartj/ehaf874`)
+- **License:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
